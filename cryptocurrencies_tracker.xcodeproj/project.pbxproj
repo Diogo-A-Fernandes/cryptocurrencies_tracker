@@ -1,0 +1,588 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		BBA26D0C2EC5E98000A7DFEB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BBA26CED2EC5E97F00A7DFEB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BBA26CF42EC5E97F00A7DFEB;
+			remoteInfo = cryptocurrencies_tracker;
+		};
+		BBA26D162EC5E98000A7DFEB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BBA26CED2EC5E97F00A7DFEB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BBA26CF42EC5E97F00A7DFEB;
+			remoteInfo = cryptocurrencies_tracker;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		BBA26CF52EC5E97F00A7DFEB /* cryptocurrencies_tracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = cryptocurrencies_tracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BBA26D0B2EC5E98000A7DFEB /* cryptocurrencies_trackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = cryptocurrencies_trackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BBA26D152EC5E98000A7DFEB /* cryptocurrencies_trackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = cryptocurrencies_trackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		BBA26D1D2EC5E98000A7DFEB /* Exceptions for "cryptocurrencies_tracker" folder in "cryptocurrencies_tracker" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = BBA26CF42EC5E97F00A7DFEB /* cryptocurrencies_tracker */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		BBA26CF72EC5E97F00A7DFEB /* cryptocurrencies_tracker */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				BBA26D1D2EC5E98000A7DFEB /* Exceptions for "cryptocurrencies_tracker" folder in "cryptocurrencies_tracker" target */,
+			);
+			path = cryptocurrencies_tracker;
+			sourceTree = "<group>";
+		};
+		BBA26D0E2EC5E98000A7DFEB /* cryptocurrencies_trackerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = cryptocurrencies_trackerTests;
+			sourceTree = "<group>";
+		};
+		BBA26D182EC5E98000A7DFEB /* cryptocurrencies_trackerUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = cryptocurrencies_trackerUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BBA26CF22EC5E97F00A7DFEB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBA26D082EC5E98000A7DFEB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBA26D122EC5E98000A7DFEB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BBA26CEC2EC5E97F00A7DFEB = {
+			isa = PBXGroup;
+			children = (
+				BBA26CF72EC5E97F00A7DFEB /* cryptocurrencies_tracker */,
+				BBA26D0E2EC5E98000A7DFEB /* cryptocurrencies_trackerTests */,
+				BBA26D182EC5E98000A7DFEB /* cryptocurrencies_trackerUITests */,
+				BBA26CF62EC5E97F00A7DFEB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BBA26CF62EC5E97F00A7DFEB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BBA26CF52EC5E97F00A7DFEB /* cryptocurrencies_tracker.app */,
+				BBA26D0B2EC5E98000A7DFEB /* cryptocurrencies_trackerTests.xctest */,
+				BBA26D152EC5E98000A7DFEB /* cryptocurrencies_trackerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BBA26CF42EC5E97F00A7DFEB /* cryptocurrencies_tracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BBA26D1E2EC5E98000A7DFEB /* Build configuration list for PBXNativeTarget "cryptocurrencies_tracker" */;
+			buildPhases = (
+				BBA26CF12EC5E97F00A7DFEB /* Sources */,
+				BBA26CF22EC5E97F00A7DFEB /* Frameworks */,
+				BBA26CF32EC5E97F00A7DFEB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				BBA26CF72EC5E97F00A7DFEB /* cryptocurrencies_tracker */,
+			);
+			name = cryptocurrencies_tracker;
+			packageProductDependencies = (
+			);
+			productName = cryptocurrencies_tracker;
+			productReference = BBA26CF52EC5E97F00A7DFEB /* cryptocurrencies_tracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BBA26D0A2EC5E98000A7DFEB /* cryptocurrencies_trackerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BBA26D232EC5E98000A7DFEB /* Build configuration list for PBXNativeTarget "cryptocurrencies_trackerTests" */;
+			buildPhases = (
+				BBA26D072EC5E98000A7DFEB /* Sources */,
+				BBA26D082EC5E98000A7DFEB /* Frameworks */,
+				BBA26D092EC5E98000A7DFEB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BBA26D0D2EC5E98000A7DFEB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				BBA26D0E2EC5E98000A7DFEB /* cryptocurrencies_trackerTests */,
+			);
+			name = cryptocurrencies_trackerTests;
+			packageProductDependencies = (
+			);
+			productName = cryptocurrencies_trackerTests;
+			productReference = BBA26D0B2EC5E98000A7DFEB /* cryptocurrencies_trackerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		BBA26D142EC5E98000A7DFEB /* cryptocurrencies_trackerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BBA26D262EC5E98000A7DFEB /* Build configuration list for PBXNativeTarget "cryptocurrencies_trackerUITests" */;
+			buildPhases = (
+				BBA26D112EC5E98000A7DFEB /* Sources */,
+				BBA26D122EC5E98000A7DFEB /* Frameworks */,
+				BBA26D132EC5E98000A7DFEB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BBA26D172EC5E98000A7DFEB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				BBA26D182EC5E98000A7DFEB /* cryptocurrencies_trackerUITests */,
+			);
+			name = cryptocurrencies_trackerUITests;
+			packageProductDependencies = (
+			);
+			productName = cryptocurrencies_trackerUITests;
+			productReference = BBA26D152EC5E98000A7DFEB /* cryptocurrencies_trackerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BBA26CED2EC5E97F00A7DFEB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2610;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					BBA26CF42EC5E97F00A7DFEB = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					BBA26D0A2EC5E98000A7DFEB = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = BBA26CF42EC5E97F00A7DFEB;
+					};
+					BBA26D142EC5E98000A7DFEB = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = BBA26CF42EC5E97F00A7DFEB;
+					};
+				};
+			};
+			buildConfigurationList = BBA26CF02EC5E97F00A7DFEB /* Build configuration list for PBXProject "cryptocurrencies_tracker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BBA26CEC2EC5E97F00A7DFEB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BBA26CF62EC5E97F00A7DFEB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BBA26CF42EC5E97F00A7DFEB /* cryptocurrencies_tracker */,
+				BBA26D0A2EC5E98000A7DFEB /* cryptocurrencies_trackerTests */,
+				BBA26D142EC5E98000A7DFEB /* cryptocurrencies_trackerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BBA26CF32EC5E97F00A7DFEB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBA26D092EC5E98000A7DFEB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBA26D132EC5E98000A7DFEB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BBA26CF12EC5E97F00A7DFEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBA26D072EC5E98000A7DFEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBA26D112EC5E98000A7DFEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BBA26D0D2EC5E98000A7DFEB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BBA26CF42EC5E97F00A7DFEB /* cryptocurrencies_tracker */;
+			targetProxy = BBA26D0C2EC5E98000A7DFEB /* PBXContainerItemProxy */;
+		};
+		BBA26D172EC5E98000A7DFEB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BBA26CF42EC5E97F00A7DFEB /* cryptocurrencies_tracker */;
+			targetProxy = BBA26D162EC5E98000A7DFEB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BBA26D1F2EC5E98000A7DFEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = cryptocurrencies_tracker/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "myself.cryptocurrencies-tracker";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BBA26D202EC5E98000A7DFEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = cryptocurrencies_tracker/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "myself.cryptocurrencies-tracker";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BBA26D212EC5E98000A7DFEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BBA26D222EC5E98000A7DFEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BBA26D242EC5E98000A7DFEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "myself.cryptocurrencies-trackerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/cryptocurrencies_tracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/cryptocurrencies_tracker";
+			};
+			name = Debug;
+		};
+		BBA26D252EC5E98000A7DFEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "myself.cryptocurrencies-trackerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/cryptocurrencies_tracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/cryptocurrencies_tracker";
+			};
+			name = Release;
+		};
+		BBA26D272EC5E98000A7DFEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "myself.cryptocurrencies-trackerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = cryptocurrencies_tracker;
+			};
+			name = Debug;
+		};
+		BBA26D282EC5E98000A7DFEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "myself.cryptocurrencies-trackerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = cryptocurrencies_tracker;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BBA26CF02EC5E97F00A7DFEB /* Build configuration list for PBXProject "cryptocurrencies_tracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBA26D212EC5E98000A7DFEB /* Debug */,
+				BBA26D222EC5E98000A7DFEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BBA26D1E2EC5E98000A7DFEB /* Build configuration list for PBXNativeTarget "cryptocurrencies_tracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBA26D1F2EC5E98000A7DFEB /* Debug */,
+				BBA26D202EC5E98000A7DFEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BBA26D232EC5E98000A7DFEB /* Build configuration list for PBXNativeTarget "cryptocurrencies_trackerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBA26D242EC5E98000A7DFEB /* Debug */,
+				BBA26D252EC5E98000A7DFEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BBA26D262EC5E98000A7DFEB /* Build configuration list for PBXNativeTarget "cryptocurrencies_trackerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBA26D272EC5E98000A7DFEB /* Debug */,
+				BBA26D282EC5E98000A7DFEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BBA26CED2EC5E97F00A7DFEB /* Project object */;
+}
